@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Mount Manager
+Comment=Manage network folder and local partition automounts
+Exec=sh -c 'pkexec env DISPLAY=$DISPLAY XAUTHORITY=$XAUTHORITY /usr/local/bin/mount-manager'
+Icon=folder-remote
+Terminal=false
+Categories=System;Settings;
+Keywords=mount;samba;cifs;partition;network;fstab;disk;
